@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent War - Business Information for Stripe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-gray-100 p-6">
+    <div class="max-w-5xl mx-auto space-y-8">
+        
+        <!-- Header -->
+        <div class="text-center py-12 border-b border-green-600/30">
+            <div class="flex items-center justify-center gap-3 mb-4">
+                <svg class="w-16 h-16 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+                <h1 class="text-5xl font-bold text-green-400">AGENT WAR</h1>
+            </div>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                A Competitive Strategy Game with Real-World Integration
+            </p>
+        </div>
+
+        <!-- Business Overview -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 flex items-center gap-2 font-bold">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    Business Overview
+                </h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <p class="text-lg">
+                    <strong class="text-white">Agent War</strong> is an innovative browser-based strategy game where players create and develop secret agents, complete missions, and compete against other players in a persistent online world.
+                </p>
+                <p>
+                    The game combines elements of role-playing, strategy, and competitive gameplay, offering players a unique experience where their decisions and skill development directly impact their success in missions and tournaments.
+                </p>
+                <div class="bg-blue-900/30 border border-blue-600/50 rounded p-4 mt-4">
+                    <p class="text-blue-400">
+                        <strong>Primary Market:</strong> Strategy game enthusiasts, competitive gamers, and players who enjoy character progression and skill-based challenges.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 flex items-center gap-2 font-bold">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                    </svg>
+                    How The Game Works
+                </h2>
+            </div>
+            <div class="p-6">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                            Character Creation
+                        </h3>
+                        <p class="text-sm">
+                            Players create unique agents with customizable attributes (Intelligence, Strength, Dexterity, Charisma, Wisdom, Endurance) and over 30 different skills ranging from hacking to combat to negotiation.
+                        </p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                            Mission System
+                        </h3>
+                        <p class="text-sm">
+                            Players complete various missions to earn Agent Points and Experience Points. Missions range from cyber operations to field work, requiring different skill combinations.
+                        </p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                            Competitive Tournaments
+                        </h3>
+                        <p class="text-sm">
+                            Regular tournaments allow players to compete for substantial rewards. Tournament formats include point races, elimination challenges, and team battles.
+                        </p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                            Equipment & Upgrades
+                        </h3>
+                        <p class="text-sm">
+                            Players can purchase equipment using in-game tokens to enhance their agents' capabilities. Equipment provides bonuses to various attributes and skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monetization Model -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">Monetization Model</h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <p>
+                    <strong class="text-white">Agent War</strong> operates on a freemium model where the core gameplay is free, but players can purchase in-game tokens to access premium equipment and accelerate their progression.
+                </p>
+                
+                <div class="bg-gray-700 p-4 rounded space-y-3">
+                    <h3 class="text-white font-bold">Token System</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Players earn <strong class="text-yellow-400">Agent Points</strong> by completing missions</li>
+                        <li>• Agent Points can be converted to <strong class="text-yellow-400">Tokens</strong> in-game</li>
+                        <li>• Players can also purchase Tokens directly with real money via Stripe</li>
+                        <li>• Tokens are used to buy equipment, enter premium tournaments, and access exclusive features</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-700 p-4 rounded space-y-3">
+                    <h3 class="text-white font-bold">Pricing Structure</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+                        <div class="bg-gray-600 p-3 rounded text-center">
+                            <div class="text-yellow-400 font-bold">100 Tokens</div>
+                            <div class="text-white">€0.99</div>
+                        </div>
+                        <div class="bg-gray-600 p-3 rounded text-center">
+                            <div class="text-yellow-400 font-bold">500 Tokens</div>
+                            <div class="text-white">€4.49</div>
+                        </div>
+                        <div class="bg-gray-600 p-3 rounded text-center">
+                            <div class="text-yellow-400 font-bold">1,000 Tokens</div>
+                            <div class="text-white">€7.99</div>
+                        </div>
+                        <div class="bg-gray-600 p-3 rounded text-center">
+                            <div class="text-yellow-400 font-bold">2,500 Tokens</div>
+                            <div class="text-white">€17.99</div>
+                        </div>
+                        <div class="bg-gray-600 p-3 rounded text-center">
+                            <div class="text-yellow-400 font-bold">5,000 Tokens</div>
+                            <div class="text-white">€29.99</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What Players Receive -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">What Players Receive</h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <p>
+                    When players purchase tokens, they receive digital in-game currency that can be used immediately for:
+                </p>
+                <ul class="space-y-2 ml-6 list-disc">
+                    <li><strong class="text-white">Equipment Purchases:</strong> Advanced gear that enhances agent capabilities</li>
+                    <li><strong class="text-white">Tournament Entry:</strong> Access to premium competitive events with larger prize pools</li>
+                    <li><strong class="text-white">Exclusive Items:</strong> Rare and legendary equipment not available through regular gameplay</li>
+                    <li><strong class="text-white">Cosmetic Upgrades:</strong> Visual customization options for agents</li>
+                </ul>
+                
+                <div class="bg-green-900/30 border border-green-600/50 rounded p-4 mt-4">
+                    <p class="text-green-400">
+                        <strong>Important:</strong> All purchases are for digital goods only. Players receive tokens instantly upon successful payment, which are immediately available in their account.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Mechanics & Fair Play -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">Game Mechanics & Fair Play</h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <div class="space-y-3">
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2">Skill-Based Gameplay</h3>
+                        <p class="text-sm">
+                            Success in Agent War depends primarily on player strategy, skill allocation decisions, and mission completion. While tokens provide advantages, they don't guarantee victory.
+                        </p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2">Free-to-Play Viable</h3>
+                        <p class="text-sm">
+                            Players can progress through the entire game without spending money. Agent Points earned from missions can be converted to tokens, though at a slower rate than purchasing.
+                        </p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded">
+                        <h3 class="text-white font-bold mb-2">No Gambling Elements</h3>
+                        <p class="text-sm">
+                            All purchases are straightforward transactions. Players know exactly what they're buying - there are no loot boxes, random rewards, or gambling mechanics.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security & Compliance -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">Security & Compliance</h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <ul class="space-y-2 ml-6 list-disc">
+                    <li>All payment processing handled securely through Stripe (PCI-DSS Level 1 certified)</li>
+                    <li>No credit card or payment information stored on our servers</li>
+                    <li>User authentication and data protection in accordance with GDPR</li>
+                    <li>Clear refund policy displayed to users before purchase</li>
+                    <li>Age-appropriate content (Teen rating - no graphic violence or inappropriate content)</li>
+                    <li>Transparent pricing - all costs clearly displayed before checkout</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Customer Support & Refunds -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">Customer Support & Refunds</h2>
+            </div>
+            <div class="p-6 space-y-4 text-gray-300">
+                <div class="space-y-3">
+                    <p>
+                        <strong class="text-white">Support Channels:</strong> Players can contact support through in-game messaging system or email for any issues or questions.
+                    </p>
+                    <p>
+                        <strong class="text-white">Refund Policy:</strong> Refunds are available within 14 days of purchase if tokens have not been used. Once tokens are spent on in-game items, they cannot be refunded.
+                    </p>
+                    <p>
+                        <strong class="text-white">Dispute Resolution:</strong> All payment disputes are handled promptly in cooperation with Stripe's dispute resolution process.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="bg-gray-800 border border-green-600/30 rounded-lg overflow-hidden">
+            <div class="p-6 border-b border-gray-700">
+                <h2 class="text-2xl text-green-400 font-bold">Contact Information</h2>
+            </div>
+            <div class="p-6 text-gray-300">
+                <div class="space-y-2">
+                    <p><strong class="text-white">Game Name:</strong> Agent War</p>
+                    <p><strong class="text-white">Platform:</strong> Web-based (Browser Game)</p>
+                    <p><strong class="text-white">Business Model:</strong> Freemium with in-app purchases</p>
+                    <p><strong class="text-white">Payment Processor:</strong> Stripe</p>
+                    <p><strong class="text-white">Target Audience:</strong> Strategy game players, ages 13+</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center py-8 border-t border-green-600/30">
+            <p class="text-gray-400 text-sm">
+                This document is provided for business verification purposes.
+            </p>
+            <p class="text-gray-400 text-sm mt-2">
+                Agent War © 2025 | All rights reserved
+            </p>
+        </div>
+    </div>
+</body>
+</html>
